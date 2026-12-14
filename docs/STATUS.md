@@ -30,6 +30,9 @@ Last updated: 2026-11-09
 
 - 2026-10-24 — CI gate (`ci-gate`) on `main` and `dev`, and an allow-list that closes
   pull requests from other logins. GitHub rulesets for `main`/`dev` are repository settings.
+- 2026-12-14 — The allow-list workflow is gone. GitHub blocks `pull_request_target` in public
+  repositories by default since 2026-12-02, so it failed to start on every pull request. The
+  repository setting "Pull requests: Collaborators only" does the same job without a workflow.
 
 - 2026-10-22 — files and protocols (platform Phases 7–8) on `feat/files-and-protocols`:
   spec v0.5.0; `client.files` (create/get/delete, multipart, 25 MB guard), run

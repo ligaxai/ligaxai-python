@@ -1,7 +1,8 @@
 # Contributing to ligaxai
 
-Pull requests are accepted from the logins listed in `.github/CONTRIBUTORS`; others are
-closed automatically. Issues are open to everyone.
+Anyone may open an issue. Pull requests are limited to collaborators (Settings → General → Pull
+requests: **Collaborators only**); anyone else is asked to open an issue instead. Becoming a
+collaborator is the owner's decision.
 
 ## Set up and run the gate
 

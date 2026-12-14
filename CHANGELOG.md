@@ -8,6 +8,11 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
+- **Pull requests are limited to collaborators** by the repository setting "Pull requests:
+  Collaborators only". The `contributors.yml` workflow and `.github/CONTRIBUTORS` are removed:
+  GitHub blocks `pull_request_target` in public repositories by default since 2026-12-02, so the
+  workflow failed to start on every pull request.
+
 - **Releases work like the TypeScript SDK's.** A merge to `main` with a new version in
   `_version.py` publishes it to PyPI after approval in the `pypi` environment, then tags the commit
   `vX.Y.Z`; pushing a tag by hand is no longer the trigger. A merge whose version is already on PyPI
